@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.wallacevandaikart.central",
+    "sha256_cert_fingerprints": ["BA:03:14:E5:14:08:55:C0:1A:3D:00:12:6D:BC:68:7F:E1:72:28:24:85:88:BD:7A:5B:2B:38:63:07:5B:F6:6C"]
+  }
+}]
